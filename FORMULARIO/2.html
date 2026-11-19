@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Datos Recibidos</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <form action="1.php" method="post">
+         <label for="pizzas">Pizzas:</label>
+        <select name="pizzas[]" id="pizzas" multiple>
+            <option value="">Elige el tipo de pizza</option>
+            <option value="Americana"> Americana</option>
+            <option value="BBQ">BBQ</option>
+            <option value="10 quesos">10 Quesos</option>
+        </select>
+
+
+
+        <p>Nombre: <input type="text" name="nombre"></p>
+        <p>Contraseña: <input type="password" name="clave"></p>
+        <p>Email: <input type="email" name="email"></p>
+        <p>Nº de Pizzas: <input type="number" name="cantidad"></p>
+        <p>Fecha <input type="date" name="fecha"></p>
+        
+        <p>Tamaño:
+            <input type="radio" name="tamano" value="mediana">Mediana
+            <input type="radio" name="tamano" value="grande">Grande
+        </p>
+        
+        <p>Pago:
+            <input type="radio" name="pago" value="targeta">Tarjeta
+            <input type="radio" name="pago" value="efectivo">Efectivo
+        </p>
+
+        <p>Extras:
+            <input type="checkbox" name="queso" value="Si">Queso
+            <input type="checkbox" name="bacon" value="si">Bacon
+        </p>
+
+        <p>Comentarios:<br><textarea name="comentarios"></textarea></p>
+        
+        <p>
+        <input type="submit" value="Enviar">
+        </p>    
+
+    </form>    
+</body>
+</html>
